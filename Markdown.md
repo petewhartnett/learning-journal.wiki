@@ -5,6 +5,7 @@ One example of how Markdown makes it easy to create content that looks professio
 
 ### Block Quotes
 
+
 As Wayne Gretzky once said:
 > you miss 100% of the shots you don't take. 
 
