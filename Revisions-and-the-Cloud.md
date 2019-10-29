@@ -13,3 +13,6 @@ The following is the correct format -
 The Following is the correct format -
 
 **git add***
+
+
+Files are now tracked and staged for committing! 
